@@ -234,3 +234,5 @@ Guild Plugin provides a comprehensive API for developers to integrate with their
 - [GUIManager](file://D:\Guild\src\main\java\com\guild\core\gui\GUIManager.java#L21-L306) - GUI management system
 
 For detailed API documentation, please refer to the Javadoc included with the plugin.
+
+**About**: [About Me](https://github.com/chenasyd/-GuildPlugin/wiki/_about)
