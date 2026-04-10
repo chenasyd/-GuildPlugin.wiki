@@ -19,11 +19,11 @@ GuildPlugin is a powerful Minecraft guild system plugin that provides complete g
 ## 🚀 快速开始 | Quick Start
 
 ### 中文
-- [README 中文版](../README_CN.md) - 项目概述和安装指南
+- [README 中文版](./README_CN.md) - 项目概述和安装指南
 - [模块开发指南](./MODULE_DEVELOPER_GUIDE.md) - 模块开发详细说明
 
 ### English
-- [README English](../README_EN.md) - Project overview and installation guide
+- [README English](./README_EN.md) - Project overview and installation guide
 - [Module Development Guide](./MODULE_DEVELOPER_GUIDE.md) - Detailed module development instructions
 
 ---
