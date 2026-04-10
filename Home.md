@@ -102,9 +102,9 @@ Contributions, bug reports, and suggestions are welcome! Please check the GitHub
 
 ## 📄 许可证 | License
 
-本项目采用 MIT 许可证 - 详见 [LICENSE](../LICENSE) 文件。
+本项目采用 MIT 许可证 - 详见 [LICENSE](https://github.com/chenasyd/-GuildPlugin/blob/main/LICENSE) 文件。
 
-This project is licensed under the MIT License - see the [LICENSE](../LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/chenasyd/-GuildPlugin/blob/main/LICENSE) file for details.
 
 ---
 
