@@ -242,8 +242,14 @@ See `plugins/database.sql` for complete SQL schema.
 
 ## Changelog
 
-### v1.3.6 (Latest version)
-- Further improved the SDK module loader
+### v1.4.2 (Latest version)
+- Unified version configuration management,只需修改一个配置即可全局生效
+- Fixed command execution errors
+- Enhanced currency system, including A-coin automatic growth and C-coin quest system
+- Optimized workflow file, resolved build artifact not found issue
+- Completed GuildQuestModule quest system module
+- SDK coverage increased to 100%
+- Updated all documentation to latest status
 
 ### v1.3.5
 - Improved the SDK module loader
@@ -289,12 +295,12 @@ See `plugins/database.sql` for complete SQL schema.
 
 - [ ] Guild war system (partially implemented)
 - [ ] Guild shop
-- [ ] Guild quest system
+- [x] Guild quest system ✅
 - [ ] Guild leaderboard
 - [ ] Guild event system
 - [ ] Guild storage
-- [ ] Guild announcement system
-- [ ] Plugin extension marketplace (In development)
+- [x] Guild announcement system ✅
+- [x] Plugin extension marketplace ✅
 - [ ] Quick resource updates
 - [ ] Quick error feedback
 - [ ] Error reporting with code locations
