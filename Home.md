@@ -72,6 +72,8 @@ GuildPlugin 采用模块化设计，允许开发者创建自定义模块来扩�
 **模块示例：**
 - 公告模块 (Announcement Module)
 - 成员等级模块 (Member Rank Module)
+- 公会统计模块 (Guild Stats Module)
+- 公会任务模块 (Guild Quest Module)
 
 **开发资源：**
 - [SDK 开发者指南](./SDK-Developer-Guide.md) - 学习如何开发模块
@@ -83,6 +85,8 @@ GuildPlugin uses a modular design that allows developers to create custom module
 **Module Examples:**
 - Announcement Module
 - Member Rank Module
+- Guild Stats Module
+- Guild Quest Module
 
 **Development Resources:**
 - [SDK Developer Guide](./SDK-Developer-Guide.md) - Learn how to develop modules
@@ -115,4 +119,4 @@ This project is licensed under the MIT License - see the [LICENSE](https://githu
 
 ---
 
-**最后更新 | Last Updated**: 2026-04-10
+**最后更新 | Last Updated**: 2026-04-12
